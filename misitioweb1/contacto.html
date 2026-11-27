@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Antonio">
+    <meta name="description" content="Contacto con Pixel Games">
+    <title>Contacto - Pixel Games</title>
+</head>
+
+<body bgcolor="#121212" text="#FFFFFF" link="#00FFFF">
+
+    <div align="center">
+        <img src="imagenes/logo.png" alt="Logo Pixel Games" width="150">
+        <h1>Contacta con nosotros</h1>
+    </div>
+
+    <hr>
+
+    <div align="center">
+        <a href="index.html">Inicio</a> |
+        <a href="soy.html">Quiénes somos</a> |
+        <a href="servicios.html">Servicios</a> |
+        <a href="contacto.html">Contacto</a>
+    </div>
+
+    <hr>
+
+    <h2>Información de contacto</h2>
+
+    <p><b>Email:</b> pixelgames@example.com</p>
+    <p><b>Teléfono:</b> 600 000 000</p>
+    <p><b>Dirección:</b> Albacete, España</p>
+
+    <h2>Formulario de contacto</h2>
+
+    <form method="post" action="enviado.php" enctype="multipart/form-data">
+
+        <fieldset>
+
+            <legend>Datos personales</legend>
+
+            <table>
+
+                <tr>
+                    <td>Nombre:</td>
+                    <td>
+                        <input type="text" name="nombre" size="30" maxlength="50">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Apellidos:</td>
+                    <td>
+                        <input type="text" name="apellidos" size="30" maxlength="60">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Correo electrónico:</td>
+                    <td>
+                        <input type="text" name="correo" size="30">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Teléfono:</td>
+                    <td>
+                        <input type="text" name="telefono" size="15" maxlength="9">
+                    </td>
+                </tr>
+
+            </table>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Información del proyecto</legend>
+
+            ¿Eres una empresa o un particular?
+
+            <br><br>
+
+            <input type="radio" name="cliente" value="empresa"> Empresa
+
+            <input type="radio" name="cliente" value="particular" checked> Particular
+
+            <br><br>
+
+            Servicios que te interesan:
+
+            <br><br>
+
+            <input type="checkbox" name="servicio[]" value="programacion"> Programación
+
+            <br>
+
+            <input type="checkbox" name="servicio[]" value="diseno"> Diseño
+
+            <br>
+
+            <input type="checkbox" name="servicio[]" value="modelado"> Modelado 3D
+
+            <br>
+
+            <input type="checkbox" name="servicio[]" value="animacion"> Animación
+
+            <br><br>
+
+            Plataforma del videojuego:
+
+            <select name="plataforma">
+
+                <option value="pc">Ordenador</option>
+                <option value="consola">Consola</option>
+                <option value="movil">Móvil</option>
+
+            </select>
+
+            <br><br>
+
+            Género del videojuego:
+
+            <select name="genero">
+
+                <option value="aventura">Aventura</option>
+                <option value="accion">Acción</option>
+                <option value="rpg">RPG</option>
+                <option value="terror">Terror</option>
+                <option value="simulacion">Simulación</option>
+                <option value="otros">Otros</option>
+
+            </select>
+
+            <br><br>
+
+            Describe tu proyecto:
+
+            <br>
+
+            <textarea name="mensaje" cols="60" rows="5"></textarea>
+
+            <br><br>
+
+            Adjunta un documento de tu proyecto:
+
+            <input type="file" name="fichero">
+
+        </fieldset>
+
+        <br>
+
+        <div align="center">
+
+            <input type="submit" value="Enviar formulario">
+
+            <input type="reset" value="Borrar formulario">
+
+        </div>
+
+    </form>
+
+    <hr>
+
+    <div align="center">
+        <p>Pixel Games - 2026</p>
+    </div>
+
+</body>
+
+</html>
